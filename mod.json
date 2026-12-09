@@ -6,7 +6,7 @@
     },
     "id": "community-developer.hide-pause-menu-buttons",
     "name": "Hide Pause Menu Buttons",
-    "version": "v1.2.0",
+    "version": "1.2.0",
     "developer": "Maner682",
     "description": "Customize which buttons appear in the Geometry Dash pause menu, with automatic repositioning and support for Normal, Practice and Editor modes.",
     "dependencies": {
