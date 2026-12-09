@@ -1,0 +1,73 @@
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Ignore build folders
+**/build
+build-*/
+cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Workspace files
+*.sublime-workspace
+
+# Visual Studio Code
+**/.vscode
+.history/
+
+# clangd
+.cache/
+
+# Visual Studio
+.vs/
+*.pdb
+*.ilk
+
+# CLion
+.idea/
+
+# macOS
+**/.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Geode compiled mod
+*.geode
