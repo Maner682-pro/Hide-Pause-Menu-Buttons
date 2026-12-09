@@ -1,0 +1,76 @@
+
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "community-developer.hide-pause-menu-buttons",
+    "name": "Hide Pause Menu Buttons",
+    "version": "v1.2.0",
+    "developer": "Maner682",
+    "description": "Customize which buttons appear in the Geometry Dash pause menu, with automatic repositioning and support for Normal, Practice and Editor modes.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.24.1"
+    },
+    "settings": {
+        "normal-title": {
+            "type": "title",
+            "name": "Normal Mode"
+        },
+        "hide-left-skull": {
+            "name": "Death Tracker",
+            "type": "bool",
+            "default": true
+        },
+        "hide-left-x": {
+            "name": "Death Markers",
+            "type": "bool",
+            "default": true
+        },
+        "hide-left-chat": {
+            "name": "Comments",
+            "type": "bool",
+            "default": true
+        },
+        "hide-left-scroll": {
+            "name": "Quests",
+            "type": "bool",
+            "default": true
+        },
+        "hide-right-eye": {
+            "name": "Hide Pause Menu",
+            "type": "bool",
+            "default": true
+        },
+
+        "editor-title": {
+            "type": "title",
+            "name": "Editor Mode"
+        },
+        "hide-editor-speed-modifier": {
+            "name": "Speed Modifier",
+            "type": "bool",
+            "default": true
+        },
+        "hide-ignore-damage": {
+            "name": "Ignore Damage",
+            "type": "bool",
+            "default": true
+        },
+
+        "additional-title": {
+            "type": "title",
+            "name": "More"
+        },
+        "hide-practice-opacity": {
+            "name": "Practice UI",
+            "type": "bool",
+            "default": true
+        },
+        "hide-options": {
+            "name": "Settings",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
