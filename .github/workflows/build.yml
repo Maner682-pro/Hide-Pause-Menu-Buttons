@@ -1,5 +1,5 @@
 
-name: Build Geode Mod
+name: Hide Pause Menu Buttons
 
 on:
   workflow_dispatch:
